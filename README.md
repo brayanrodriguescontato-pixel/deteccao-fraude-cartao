@@ -1,4 +1,5 @@
 # Detecção de fraude em cartão de crédito
+Projeto Santander - BootCamp Dados com Python e IA
 
 Projeto de classificação para identificar transações fraudulentas, comparando Regressão Logística, Random Forest e XGBoost.
 
