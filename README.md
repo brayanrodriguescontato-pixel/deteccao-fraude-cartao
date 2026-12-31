@@ -63,7 +63,9 @@ O `GridSearchCV` testou `max_depth` (3 e 5) e `n_estimators` (50 e 100) no XGBoo
 
 Foram gerados o gráfico de importância das variáveis do XGBoost e o gráfico de barras do SHAP, calculado sobre as 100 primeiras transações do teste. Ele mostra o peso médio de cada variável nessa amostra.
 
-As variáveis de maior peso no SHAP foram: **[PREENCHER com as primeiras do gráfico]**.
+As variáveis de maior peso no SHAP foram: 
+<img width="875" height="568" alt="download" src="https://github.com/user-attachments/assets/61bcd910-9ee2-4461-bdab-f092a989de06" />
+
 
 Como `V1` a `V28` vêm de PCA, não é possível associá-las a características reais da transação.
 
